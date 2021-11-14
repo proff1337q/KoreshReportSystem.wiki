@@ -1,1 +1,1 @@
-Inspired by automation @ ks2_clan
+Inspired by idleness @ ks2_clan
