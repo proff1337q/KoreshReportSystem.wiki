@@ -1,1 +1,1 @@
-Welcome to the KoreshReportSystem wiki!
+Возможно здесь будет общая информация о проекте.
